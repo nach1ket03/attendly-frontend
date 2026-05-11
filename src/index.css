@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979..1990&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+* { font-family: 'Outfit', sans-serif; box-sizing: border-box; }
+
+body { margin: 0; background: #F7F6F3; color: #37352F; }
+
+#root { min-height: 100vh; }
+
+.font-brand { font-family: 'Climate Crisis', sans-serif !important; }
+
+/* ── Buttons ── */
+.btn-primary {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  background: #37352F; color: #fff;
+  font-weight: 600; font-size: 0.88rem;
+  padding: 9px 18px; border-radius: 8px; border: none; cursor: pointer;
+  transition: background 0.15s ease;
+}
+.btn-primary:hover { background: #1a1915; }
+.btn-primary:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.btn-secondary {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  background: #fff; color: #37352F;
+  font-weight: 600; font-size: 0.88rem;
+  padding: 9px 18px; border-radius: 8px;
+  border: 1.5px solid #D3D1CB; cursor: pointer;
+  transition: background 0.15s ease;
+}
+.btn-secondary:hover { background: #F1F0EF; }
+
+.btn-ghost {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  background: transparent; color: #787774;
+  font-weight: 500; font-size: 0.88rem;
+  padding: 9px 18px; border-radius: 8px;
+  border: 1.5px solid #E3E2E0; cursor: pointer;
+  transition: background 0.15s ease;
+}
+.btn-ghost:hover { background: #EBEBEA; color: #37352F; }
+
+.btn-danger {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  background: transparent; color: #EB5757;
+  font-weight: 500; font-size: 0.85rem;
+  padding: 7px 14px; border-radius: 8px;
+  border: 1.5px solid #F5C2C2; cursor: pointer;
+  transition: background 0.15s ease;
+}
+.btn-danger:hover { background: #FFF0F0; }
+
+/* ── Cards ── */
+.card {
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #E3E2E0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* ── Inputs ── */
+.input {
+  width: 100%;
+  border: 1.5px solid #D3D1CB;
+  border-radius: 8px;
+  padding: 9px 13px;
+  font-size: 0.88rem;
+  outline: none;
+  background: #fff;
+  color: #37352F;
+  transition: border-color 0.15s ease;
+}
+.input:focus { border-color: #9B9A97; box-shadow: 0 0 0 2px rgba(55,53,47,0.08); }
+
+.label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #787774;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ── Badge ── */
+.badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  background: #F1F0EF;
+  color: #37352F;
+  padding: 2px 9px;
+  border-radius: 5px;
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+/* ── Stat card ── */
+.stat-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid #E3E2E0;
+}
